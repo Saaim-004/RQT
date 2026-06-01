@@ -1,0 +1,28 @@
+running develop
+running egg_info
+creating src/fern_rqt.egg-info
+writing src/fern_rqt.egg-info/PKG-INFO
+writing dependency_links to src/fern_rqt.egg-info/dependency_links.txt
+writing requirements to src/fern_rqt.egg-info/requires.txt
+writing top-level names to src/fern_rqt.egg-info/top_level.txt
+writing manifest file 'src/fern_rqt.egg-info/SOURCES.txt'
+reading manifest file 'src/fern_rqt.egg-info/SOURCES.txt'
+writing manifest file 'src/fern_rqt.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/lib/python3.10/site-packages/fern-rqt.egg-link (link to src)
+Installing fern_simulator_steering_gui script to /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/lib/fern_rqt
+Installing mission_control_gui script to /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/lib/fern_rqt
+
+Installed /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/src
+running symlink_data
+creating /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt/config
+symbolically linking /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/config/fern_sim.perspective -> /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt/config
+creating /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt/resource
+symbolically linking /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/resource/FernSimulatorSteeringGUI.ui -> /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt/resource
+symbolically linking /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/resource/FernMissionControlGUI.ui -> /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt/resource
+symbolically linking /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/plugin.xml -> /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt
+creating /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/ament_index
+creating /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/ament_index/resource_index
+creating /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/ament_index/resource_index/packages
+symbolically linking /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/resource/fern_rqt -> /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/ament_index/resource_index/packages
+symbolically linking /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/package.xml -> /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt

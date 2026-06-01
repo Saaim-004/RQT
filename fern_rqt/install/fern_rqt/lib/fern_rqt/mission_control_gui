@@ -1,0 +1,7 @@
+#!/usr/bin/python3
+# EASY-INSTALL-DEV-SCRIPT: 'fern-rqt==2.0.0','mission_control_gui'
+__requires__ = 'fern-rqt==2.0.0'
+__import__('pkg_resources').require('fern-rqt==2.0.0')
+__file__ = '/home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/scripts/mission_control_gui'
+with open(__file__) as f:
+    exec(compile(f.read(), __file__, 'exec'))

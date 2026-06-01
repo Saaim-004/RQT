@@ -1,0 +1,30 @@
+[0.499s] Invoking command in '/home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt': PYTHONPATH=/home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/build --no-deps symlink_data
+[0.690s] running develop
+[0.779s] running egg_info
+[0.779s] creating src/fern_rqt.egg-info
+[0.779s] writing src/fern_rqt.egg-info/PKG-INFO
+[0.779s] writing dependency_links to src/fern_rqt.egg-info/dependency_links.txt
+[0.779s] writing requirements to src/fern_rqt.egg-info/requires.txt
+[0.779s] writing top-level names to src/fern_rqt.egg-info/top_level.txt
+[0.779s] writing manifest file 'src/fern_rqt.egg-info/SOURCES.txt'
+[0.781s] reading manifest file 'src/fern_rqt.egg-info/SOURCES.txt'
+[0.781s] writing manifest file 'src/fern_rqt.egg-info/SOURCES.txt'
+[0.783s] running build_ext
+[0.783s] Creating /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/lib/python3.10/site-packages/fern-rqt.egg-link (link to src)
+[0.784s] Installing fern_simulator_steering_gui script to /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/lib/fern_rqt
+[0.784s] Installing mission_control_gui script to /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/lib/fern_rqt
+[0.785s] 
+[0.785s] Installed /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/src
+[0.785s] running symlink_data
+[0.785s] creating /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt/config
+[0.785s] symbolically linking /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/config/fern_sim.perspective -> /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt/config
+[0.785s] creating /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt/resource
+[0.785s] symbolically linking /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/resource/FernSimulatorSteeringGUI.ui -> /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt/resource
+[0.785s] symbolically linking /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/resource/FernMissionControlGUI.ui -> /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt/resource
+[0.785s] symbolically linking /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/plugin.xml -> /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt
+[0.785s] creating /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/ament_index
+[0.785s] creating /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/ament_index/resource_index
+[0.785s] creating /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/ament_index/resource_index/packages
+[0.785s] symbolically linking /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/resource/fern_rqt -> /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/ament_index/resource_index/packages
+[0.785s] symbolically linking /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/package.xml -> /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/share/fern_rqt
+[0.802s] Invoked command in '/home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt' returned '0': PYTHONPATH=/home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/install/fern_rqt/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/i-k-saaim/Desktop/fern_simulator/fern_ws/src/fern_rqt/build/fern_rqt/build --no-deps symlink_data

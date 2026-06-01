@@ -1,0 +1,9 @@
+source;share/fern_rqt/hook/pythonpath.ps1
+source;share/fern_rqt/hook/pythonpath.dsv
+source;share/fern_rqt/hook/pythonpath.sh
+source;share/fern_rqt/hook/ament_prefix_path.ps1
+source;share/fern_rqt/hook/ament_prefix_path.dsv
+source;share/fern_rqt/hook/ament_prefix_path.sh
+source;../../build/fern_rqt/src/share/fern_rqt/hook/pythonpath_develop.ps1
+source;../../build/fern_rqt/src/share/fern_rqt/hook/pythonpath_develop.dsv
+source;../../build/fern_rqt/src/share/fern_rqt/hook/pythonpath_develop.sh
